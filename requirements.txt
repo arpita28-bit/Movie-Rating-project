@@ -1,5 +1,5 @@
-Pandas
+pandas
 numpy
 scikit-learn
 matplotlib
-sreamlit
+streamlit
